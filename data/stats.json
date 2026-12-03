@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 815,
+    "solved": 816,
     "easy": 446,
-    "medium": 353,
+    "medium": 354,
     "hard": 16
   },
   "codeforces": {
@@ -11,7 +11,7 @@
     "rank": "newbie"
   },
   "codechef": {
-    "rating": 1332,
+    "rating": 1358,
     "stars": null
   }
 }
